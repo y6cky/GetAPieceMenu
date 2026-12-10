@@ -1,0 +1,1374 @@
+body {
+  background-color: #7f7f7f;
+  height: 9000px;
+   margin: 0;
+  padding-top: 130px; 
+scroll-behavior: smooth;
+ margin: 0;
+  background-color: #bdbdbd;                  
+ background-image:  linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+ url(images/grunge-wall-texture.jpg);
+  background-size: cover;                     
+  background-repeat: no-repeat;              
+  background-attachment: fixed;   
+
+}
+@font-face {
+  font-family: "Graffignite";
+  src: url("fonts/graffignite/Graffignite-Regular.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+html {
+  scroll-behavior: smooth;
+}
+html:focus-within {
+  scroll-behavior: smooth !important;
+}
+.menu {transform: rotate(3deg);}
+.hrs {transform: rotate(-5deg);}
+.lc {transform: rotate(8deg);}
+.wr {transform: rotate(-4deg);}
+.nav {
+  position: absolute;
+  top:170px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  z-index: 1000;                   
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 0 5%;
+}
+
+.navlogo img {
+  transition: filter 0.3s ease;
+  width: 250px;
+  height: 200px;
+  padding-top: 25px;
+ filter: 
+    drop-shadow(10px 0 0 #ffffff) 
+    drop-shadow(-10px 0 0 #ffffff) 
+    drop-shadow(0 10px 0 #f8f8f8) 
+    drop-shadow(0 -10px 0 #ffffff);
+
+}
+
+.navlogo:hover img {
+  filter: invert(1);
+}
+.nav-links {
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 4px 14px;
+  background: #fff;
+ color: #000;
+font-family: Walnut;
+font-size: 50px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  background: #000;
+  color: #fff;
+  outline: 2px solid #fff;
+   filter: 
+    drop-shadow(10px 0 0 #ffffff) 
+    drop-shadow(-10px 0 0 #ffffff) 
+    drop-shadow(0 10px 0 #f8f8f8) 
+    drop-shadow(0 -10px 0 #ffffff);
+}
+
+.navbar {
+
+  top: 0;
+  left: 50vw;
+  width: 50%;
+  margin: 0 auto;
+  word-spacing: 10px;
+   display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+
+.paintsplattop {
+
+   top:0;
+    left: 0;
+  width: 100%;
+  height: 350px;
+  z-index: -1; 
+    display: flex;
+  align-items: center;
+}
+
+.headersplat {
+  position:absolute;
+z-index: -1;
+top: 550px;
+left: -10px;
+max-width: 1300px;
+}
+
+
+.site-footer {
+  gap: 16px;
+  padding: 50px 60px;                 
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column: 1;
+}
+.pizzapaintborder {
+position:absolute;
+z-index: -1;
+top:4541px;
+left: -10px;
+filter:hue-rotate(300)
+
+}
+.pizzabottomborder {
+
+position:absolute;
+z-index: -1;
+top:6130px;
+left: 120px;
+
+}
+
+.pizzabottombordertwo {
+
+position:absolute;
+z-index: -1;
+top:7130px;
+left: 100px;
+
+}
+
+.pizzapaintbordertwo {
+position:absolute;
+z-index: -1;
+top:7541px;
+left: -10px;
+filter:hue-rotate(300)
+
+}
+.pizzapaintborderthree {
+position:absolute;
+z-index: -1;
+top:8541px;
+left: -10px;
+filter:hue-rotate(300)
+
+}
+.pizzapaintborderfour {
+position:absolute;
+z-index: -1;
+top:9130px;
+left: 100px;
+}
+
+.pizzaborderfive {
+  position:absolute;
+z-index: -1;
+top: 10130px;
+left: 50px;
+}
+
+
+
+.paintsplat,
+.paintsplat img {
+  pointer-events: none;
+}
+
+
+.paintsplat {
+  padding: none;
+  width: 100%;
+  position: relative;
+  top: -52em;
+  z-index: 1;
+}
+
+.footer-box {
+ margin-top: 15%;
+ padding-right: 5%;
+ padding-left: 4%;
+  font-family: "Patrick Hand", sans-serif;
+  font-size: 20px;
+  line-height: 1.4;
+  gap: 30px;
+  background-color: #ffffff; 
+  padding-top: 3%;             
+  border-radius: 0px; 
+width: 100px 100px;
+height: 150px;
+line-height: 1;
+}
+
+.footer-box h2 {
+  margin: 0 0 6px;
+  color: #000;
+text-align: center;
+font-family: "Sister Spray";
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 30px; /* 250% */
+  text-transform: uppercase;
+  line-height: 1;
+   gap: 30px;
+   background-color: #ffffff; 
+padding-top: 20px;             
+  border-radius: 0px; 
+      text-shadow: 2px 2px #615962;
+
+width: fit-content;
+}
+
+
+
+.container {
+  max-width: 900px;      
+  margin: 0 auto;       
+  background-color: #ffffff;
+  padding: 20px;        
+  border: 1px solid #ffffff; 
+  border-radius: 8px;     
+  box-sizing: border-box; 
+  margin-bottom: 100px;
+  
+}
+img {
+  max-width:100%;
+  height: auto;
+}
+
+.leftcontainer {
+  max-width: 400px; 
+max-height: 400px;
+  margin: 0 left;         
+  /* background-color: #ffffff; */
+  padding: 3px;         
+  /* border: 1px solid #ffffff;  */
+  border-radius: 8px;    
+  box-sizing: border-box; 
+margin-left: 150px;
+padding-bottom: 20%;
+
+}
+.mapcontainer {
+  max-width: 650px;  
+  max-height: 400px;   
+  margin: 0 left;         
+
+  border-radius: 8px;    
+  box-sizing: border-box; 
+  padding-bottom: -20%;
+  margin-right: 150px;
+
+}
+
+/* .backgroundspray {
+ background-image: url("images/title\ background.png");
+  background-size: cover;      
+  background-position: center;  
+  color: white;                
+  margin-top: 10%;
+  width: 1000px;
+  height: 200px;
+} */
+
+.threecolumn {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.twocolumn {
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3em;
+}
+
+.fourcolumn {
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+ul {
+   list-style-type: none;
+  margin: 0;
+  padding: 0;
+  
+}
+
+.no-bullets {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+
+}
+
+
+
+h1 {
+    text-align:center;
+    color: #F7701F;
+    font-family: "Sister Spray";
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  
+    text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.undertext
+{
+color: #9F3C00;
+font-family: "Sister Spray";
+font-size: 50px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-align: center;
+margin-top: -3.39em;
+text-shadow: 4px 4px 6px rgba(0, 0, 0, 0);
+  
+}
+h2 {
+    text-align:center;
+    color: #000;
+    font-family: Walnut;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-top: -1em;
+    text-shadow: 4px 4px 6px rgba(0, 0, 0, 0);
+     filter: 
+    drop-shadow(2px 0 0 #ffffff) 
+    drop-shadow(-2px 0 0 #ffffff) 
+    drop-shadow(0 2px 0 #f8f8f8) 
+    drop-shadow(0 -2px 0 #ffffff);
+
+  
+    padding: 2px;             
+      border-radius: 0px; 
+        width: fit-content;
+        grid-column: 1 / span 3;
+        margin-left: 20%;
+        transform: rotate(-3deg);
+        
+    
+}
+
+
+
+/* <!-- Slideshow container --> */
+.carousel-wrapper {
+  position: relative;
+  max-width: 800px;
+  margin: 3em auto;
+}
+
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border-radius: 12px;
+
+}
+
+    .carousel-track::-webkit-scrollbar {
+  display: none;
+    }
+
+    .slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+    }
+
+    .slide img {
+  width: 100%;
+ 
+  object-fit: cover;
+  display: block;
+    }
+
+    .slide {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+    }
+
+/* Previous & Next Arrow Buttons */
+.arrow {
+  position: absolute;
+  top: 90%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, transform 0.2s;
+  user-select: none;
+}
+.arrow:hover,
+.arrow:focus {
+  background-color: rgba(0, 0, 0, 0.85);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev {
+  left: 16px;
+}
+
+.next {
+  right: 16px;
+}
+
+h3 {
+color: black;
+font-family: "Patrick Hand";
+font-weight: 400;
+background-color: #ffffff; 
+padding: 2px;             
+  border-radius: 0px; 
+width: fit-content;
+
+}
+
+.clickmenu {
+color: #000000;
+font-family: "Graffignite";
+font-size: 40px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  padding: 2px;             
+  border-radius: 0px; 
+width: fit-content;
+grid-column: 2 / span 2;
+margin-left: 30%;
+filter: 
+    drop-shadow(2px 0 0 #ffffff) 
+    drop-shadow(-2px 0 0 #ffffff) 
+    drop-shadow(0 2px 0 #f8f8f8) 
+    drop-shadow(0 -2px 0 #ffffff);
+  text-decoration: none;
+  transform: rotate(-1deg);
+}
+
+
+
+.clickmenu:hover {
+  filter: invert(1);
+    text-decoration: none;
+
+}
+
+.clickmenu a,
+.clickmenu a:visited {
+  color: #e8731a;   
+   text-decoration: none;     
+}
+.h20 {
+ font-family: "Graffignite";
+}
+.ourstory {
+  
+    color: #740080; 
+    text-shadow: 5px 5px #e940ff;
+    font-size: 28px; 
+    font-family: Sister Spray; 
+    font-weight: 400; 
+    line-height: 30px; 
+    margin-left: 15%;
+    margin-right: 10%;
+    margin-top: 15%;
+    transform: rotate(-1deg);
+    /* background-color: #e070ff;         
+  padding: 20px;             
+  border-radius: 0px; 
+width: fit-content;
+ box-shadow: 10px 10px 8px #f9c3ff; */
+}
+
+.ourstorytext {
+  font-size:23px;
+  grid-column: 1 / span 1;
+  text-align: left;
+  margin-left: 10%;
+ 
+  transform: rotate(-1deg);
+}
+
+.ourstorycolumn {
+  margin-left: 10%;
+  grid-column: 2 / span 1;
+ transform: rotate(3deg);
+
+}
+
+.ourstorytexttwo {
+   font-size:23px;
+  grid-column: 1 / span 2;
+  padding-right: 10%;
+  padding-top: -10%;
+  margin-left: 5%;
+  transform: rotate(2deg);
+  padding-bottom: 20%;
+}
+
+/* .ourstorycolumn {
+  padding: 20px;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 20px;                  
+} */
+.hire {
+  color: #3F8D1F;
+font-size: 25px;
+font-family: Patrick Hand;
+font-weight: 500;
+word-wrap: break-word;
+grid-column: 1 / span 1;
+margin-left: 45%;
+transform: rotate(-4deg);
+}
+
+.arrowhire {
+  grid-column: 2 / span 1;
+  margin-left: 30%;
+
+}
+
+
+
+
+
+
+.applyhere {
+color: black;
+font-size: 30px;
+font-family: Walnut;
+font-weight: 500;
+word-wrap: break-word;
+background-color: #ffffff; 
+padding: 2px;             
+  border-radius: 0px; 
+width: fit-content;
+grid-column: 3 / span 1;
+transform: rotate(2deg);
+}
+
+
+.HOURS {
+color: #c90c0c;
+  text-shadow: 5px 5px #38233b;
+font-size: 24px;
+font-family: Sister Spray;
+font-weight: 400;
+line-height: 30px;
+word-wrap: break-word;
+padding-top: 5%;
+ margin-left: 10%;
+ transform: rotate(2deg);
+}
+.hourstext {
+  margin-left: 10%;
+  padding-bottom: 5%;
+  transform: rotate(-2deg);
+}
+
+.Location {
+ color: #740080; 
+    text-shadow: 5px 5px #e940ff;
+font-size: 30px;
+font-family: Sister Spray;
+font-weight: 400;
+line-height: 30px;
+word-wrap: break-word;
+margin-left: 10%;
+transform: rotate(2deg);
+}
+.locationtext {
+  top: 100px;
+  margin-left: 52%;
+  transform: rotate(-2deg);
+}
+.map {
+  width: 1px;
+  height: 1px;
+  display: absolute;
+  margin-left: 10%;
+  transform: rotate(3deg);
+  
+}
+.PhoneNumber {
+color: #0015ff;
+  text-shadow: 5px 5px #6976fc;
+font-size: 18px;
+font-family: Sister Spray;
+font-weight: 400;
+line-height: 30px;
+padding-top: 9%;
+transform: rotate(2deg);
+}
+.phonenumbertext {
+
+  margin-bottom: 25%;
+ transform: rotate(-2deg);
+ padding-bottom: 100px;
+}
+
+.Menu {
+color: #000;
+text-shadow: 5px 5px #ffffff;
+font-family: "Sister Spray";
+font-size: 45px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-top: 10%;
+Margin-left: 10%;
+ 
+}
+
+
+
+.fanfav {
+   margin-left: 13%;
+   margin-bottom: 5%;
+   font-size: 20px;
+   transform: rotate(-2deg);
+}
+.image1 {
+  grid-column: 1 / span 1;
+   margin-left: 10%;
+   transform: rotate(4deg);
+
+}
+.image2 {
+  grid-column: 2 / span 1;
+transform: rotate(-3deg);
+padding-bottom: 10%;
+}
+.image3 {
+  grid-column: 3 / span 1;
+  transform: rotate(5deg);
+}
+
+.APPETIZERS {
+color: #000B7F;
+font-family: "Sister Spray";
+text-shadow: 2px 2px #253be5;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+ transform: rotate(-2deg);
+
+}
+.appetizertext {
+  font-size: 20px;
+  color: black;
+font-family: "Patrick Hand";
+font-weight: 400;
+position: relative;
+top: -5px;
+grid-column: 1 / span 3;
+margin-left: 10%;
+margin-top: -6.5%;
+}
+
+.appetizerprice {
+  color: #000;
+font-family: Walnut;
+font-size: 32px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+padding-right: 3%;
+position: relative;
+top:15px;
+grid-column: 1 / span 1;
+margin-left: 7%;
+padding-bottom: 10%;
+margin-top: 10%;
+
+}
+
+.blue {
+  color: #4354FC;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 25px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-top: 3%;
+}
+
+
+
+
+
+
+.Pizza {
+  color: #D05BDF;
+-webkit-text-stroke-width: 4px;
+-webkit-text-stroke-color: #760085;
+text-shadow: 6px 0 0 #000;
+font-family: "Sister Spray";
+font-size: 35px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-top: 8%;
+ transform: rotate(5deg);
+/* margin-left: 10%; */
+}
+
+
+.PPizzaName {
+color: #D05BDD;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+/* margin-left: 10%; */
+
+}
+
+.OPizzaName {
+  color: #FC7019;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+/* margin-left: 10%; */
+}
+
+.OPizzaPrice {
+  color: #000;
+font-family: Walnut;
+font-size: 23px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+padding-right: 3%;
+list-style-type: none;
+margin-left: 25%;
+grid-column: 1 / span 1;
+padding-top: 5%;
+padding-bottom: 5%;
+  align-content: right;
+}
+
+.OPizzaText {
+color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-left: 5%;
+grid-column: 2 / span 3;
+align-content: right;
+margin-top: 2.5%;
+ 
+ margin-left: -14%;
+}
+
+.GPizzaName {
+  color: #87DE5C;
+
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 2 / span 1;
+/* margin-left: 10%; */
+}
+.buildyourownpizza {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+/* margin-left: 10%; */
+margin-top: 3%
+}
+
+
+.basiccheese {
+  color: #4156FF;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  grid-column: 2 / span 1;
+  /* margin-top: -20%; */
+}
+.buildyourownpizzatext {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 2 / span 2;
+gap: 20px;
+
+}
+
+span + span {
+  margin-left: 12px;
+}
+
+
+.ingredients {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 1 / span 4 ;
+padding-bottom: 5%;
+}
+
+.ingredientsprice { 
+   color: #000;
+font-family: Walnut;
+font-size: 23px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+padding-right: 3%;
+list-style-type: none;
+grid-column: 1 / span 1;
+padding-bottom: 6%;
+margin-left: 25%;
+
+
+}
+.ingredientstwo {
+color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 2 / span 1;
+
+}
+
+.ingredientcolumn {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 3 / span 1;
+}
+
+.ingredientcolumntwo {
+    color: #000;
+    list-style-type: none;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 4 / span 1;
+}
+
+
+.boxed-text {
+  border: 2px solid #333; /* thickness, style, color */
+  padding: 15px;          /* space between text and border */
+    /* shrinks box to fit text width */
+}
+
+
+
+.sandwich {
+color: #4156FF;
+-webkit-text-stroke-width: 4px;
+-webkit-text-stroke-color: #1829ab;
+text-shadow: 6px 0 0 #000;
+font-family: "Sister Spray";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-top: 10%;
+margin-bottom: -6%;
+grid-column: 1 / span 1;
+ transform: rotate(-6deg);
+
+}
+
+
+.biotwo {
+    color: #000;
+font-family: "Patrick Hand";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 1 / span 1;
+
+}
+
+.bio {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-bottom: 2%;
+padding-top: 2%;
+grid-column: 1 / span 1;
+}
+
+.submarinesandwich {
+
+color: #4156FF;
+text-shadow: 1px 0 0 #000;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #0011AB;
+font-family: Walnut;
+font-size: 35px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+grid-column: 1 / span 1;
+margin-top: -4%;
+padding-bottom: 5%;
+transform: rotate(2deg);
+}
+
+.SandwichName {
+color: #4156FF;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+
+
+}
+
+.specialtysandwich {
+color: #D558E4;
+text-shadow: 1px 0 0 #000;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #870087;
+font-family: Walnut;
+font-size: 35px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+grid-column: 1 / span 2;
+margin-top: 4%;
+transform: rotate(-2deg);
+padding-bottom: 2%;
+}
+
+
+.SpecialtyName {
+color: #D558E4;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 1 / span 1;
+padding-top: 6%;
+}
+.SpecialtyPrice {
+   color: #000;
+font-family: Walnut;
+ font-size: 32px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+padding-right: 3%;
+margin-left: 25%;
+position: relative;
+margin-top: -4%;
+grid-column: 1 / span 1;
+
+}
+.SpecialtyText {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 2 / span 1;
+align-content: right;
+margin-top:-20%;
+padding-top: 8%;
+}
+
+.Salad {
+
+color: #87DE5C;
+-webkit-text-stroke-width: 4px;
+-webkit-text-stroke-color: #42bd04;
+text-shadow: 6px 0 0 #000;
+font-family: "Sister Spray";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-top: 10%;
+grid-column: 1 / span 1;
+transform: rotate(4deg);
+
+}
+
+.saladname {
+
+  
+  color: #87DE5C;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 1 / span 1;
+padding-top: 6%;
+}
+
+p {
+color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+
+}
+
+h9 {
+color: #000;
+font-family: "Patrick Hand";
+font-size: 25px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+grid-column: 1 / span 1 ;
+
+}
+h10 {
+  color: #000;
+font-family: "Patrick Hand";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.drinks {
+
+color: #626262;
+-webkit-text-stroke-width: 4px;
+-webkit-text-stroke-color: #2f302f;
+text-shadow: 6px 0 0 #000;
+font-family: "Sister Spray";
+font-size: 30px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin-top: 3%;
+grid-column: 1 / span 1;
+transform: rotate(-2deg);
+margin-bottom: 5%;
+
+}
+
+
+.specialtycocktails {
+color: #F7701F;
+text-shadow: 1px 0 0 #000;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #A45700;
+font-family: Walnut;
+font-size: 35px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+padding-bottom: 3%;
+padding-top: 3%;
+}
+.cocktail {
+  color: #FC7019;
+text-shadow: 1px 0 0 #000;
+font-family: "Patrick Hand";
+font-size: 25px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding: 8%;
+}
+
+h11 {
+
+color: #46961F;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #29650F;
+font-family: Walnut;
+font-size: 32px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+ display: block;
+  grid-column: 1 / span 2;
+  grid-row: 1;
+
+
+}
+
+h12 {
+
+color: #000E9C;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #0019A4;
+font-family: Walnut;
+font-size: 32px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+ display: block;
+  grid-column: 3 / span 2;
+  grid-row: 1;
+
+}
+
+
+h13 {
+
+color: #840092;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: #6D0E77;
+font-family: Walnut;
+font-size: 32px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+ display: block;
+  grid-column: 5 / span 2;
+  grid-row: 1;
+  padding-bottom: 10%;
+}
+
+.softdrinks {
+margin-right: 5%;
+padding-bottom: 5%;
+}
+.softdrinkss {
+  margin-right: 10%;
+}
+
+.drinky {
+  margin-left: -30%;
+}
+.drinkyy {
+  margin-left: -90%;
+}
+
+.drinkprice {
+ color: #000;
+font-family: Walnut;
+font-style: normal;
+font-weight: 500;
+  font-size: 32px;
+  min-width: 45px;
+  margin-left:10%;
+  margin-right:20%;
+}
+.beerprice {
+  grid-column: 1 / span 1;
+  padding-bottom: 3%;
+ margin-left:10%;
+}
+.sixcolumn {
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+ .saladtext {
+ 
+font-size: 20px;
+color: black;
+font-family: "Patrick Hand";
+font-weight: 400;
+position: relative;
+top: -5px;
+grid-column: 1 / span 3;
+margin-left: 20%;
+margin-top: -6.5%;
+}
+
+ 
+
+
+
+.h11 .beerprice .beer .beerpricetwo .beertwo {
+  border: 2px solid #333; /* thickness, style, color */
+  padding: 15px;   
+}
+
+
+
+.beerprice {
+  grid-column: 1 / span 1;
+  grid-row: 2;
+   color: #000;
+font-family: Walnut;
+font-style: normal;
+font-weight: 500;
+  font-size: 32px;
+  min-width: 45px;
+}
+
+.beer {
+  grid-column: 2 / span 1;
+  grid-row: 2;
+   margin-right:20%;
+ 
+}
+
+
+
+
+.beerpricetwo {
+  grid-column: 1 / span 1;
+  grid-row: 3;
+   color: #000;
+font-family: Walnut;
+font-style: normal;
+font-weight: 500;
+  font-size: 32px;
+  min-width: 45px;
+}
+
+.beertwo {
+  grid-column: 2 / span 1;
+  grid-row: 3;
+}
+
+
+.wineprice {
+  grid-column: 3 / span 1;
+  grid-row: 2;
+   color: #000;
+font-family: Walnut;
+font-style: normal;
+font-weight: 500;
+  font-size: 32px;
+  min-width: 45px;
+}
+
+.wine {
+  grid-column: 4 / span 1;
+  grid-row: 2;
+}
+
+
+.selzerprice {
+  grid-column: 5 / span 1;
+  grid-row: 2;
+   color: #000;
+font-family: Walnut;
+font-style: normal;
+font-weight: 500;
+  font-size: 32px;
+  min-width: 45px;
+}
+
+.selzer {
+  grid-column: 6 / span 1;
+  grid-row: 2;
+}
+
+
+.topwrap {
+  text-align: center;
+  margin-top: -1000px;      /* adjust until it sits where you want */
+  position: relative;
+  z-index: 10;
+  
+}
+
+.topp {
+  display: inline-block;
+  position: relative;
+  z-index: 10;
+  filter:
+  drop-shadow(10px 0 0 #ffffff) 
+  drop-shadow(-10px 0 0 #ffffff) 
+  drop-shadow(0 10px 0 #f8f8f8) 
+  drop-shadow(0 -10px 0 #ffffff);
+   transition: filter 0.3s ease;
+
+}
+.topp:hover img {
+  filter: invert(1);
+  filter:
+  drop-shadow(6px 0 0 #ffffff) 
+  drop-shadow(-6px 0 0 #ffffff) 
+  drop-shadow(0 6px 0 #f8f8f8) 
+  drop-shadow(0 -6px 0 #ffffff);
+}
